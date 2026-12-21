@@ -177,6 +177,7 @@ footer.ft .wave{top:-1px;bottom:auto;transform:scaleY(-1)}
 .fcols a,.fcols li{color:var(--ink);font-size:1rem}
 .fcols ul{list-style:none;display:flex;flex-direction:column;gap:8px}
 .fcols a:hover{color:var(--g2);text-decoration:underline}
+.fcols .fb+p{font-size:.88rem;line-height:1.5;margin-top:10px}
 .fb{display:flex;align-items:center;gap:12px;margin-bottom:12px}
 .fb img{width:56px;height:56px}
 .fb b{font-size:1.5rem;color:var(--g1);font-weight:900;line-height:1}
