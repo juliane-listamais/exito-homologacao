@@ -222,10 +222,10 @@ details.sv .det{padding:0 26px 26px;border-top:1.5px dashed var(--line);margin:0
 .svc{align-items:start}
 /* passos */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-.step{background:var(--mint);border-radius:30px 30px 30px 80px;padding:28px 26px 26px}
+.step{background:var(--mint);border-radius:26px 26px 26px 38px;padding:28px 26px 26px}
 .step b{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--g2);color:#fff;font-size:1.3rem;font-weight:900;margin-bottom:14px}
 .step h3{color:var(--g1);font-size:1.2rem;margin-bottom:8px}
-@media (max-width:860px){.steps{grid-template-columns:1fr;gap:14px}.step{border-radius:26px 26px 26px 60px}}
+@media (max-width:860px){.steps{grid-template-columns:1fr;gap:14px}.step{border-radius:22px 22px 22px 32px}}
 /* galeria */
 .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .strip figure{aspect-ratio:3/2;overflow:hidden;box-shadow:0 10px 26px rgba(6,77,51,.14)}
