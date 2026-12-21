@@ -207,8 +207,9 @@ footer.ft .wave{top:-1px;bottom:auto;transform:scaleY(-1)}
 details.sv{display:block;padding:0;min-height:0;align-self:start}
 details.sv summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:12px;padding:26px 26px 20px}
 details.sv summary::-webkit-details-marker{display:none}
-details.sv .more{align-self:flex-end;display:inline-flex;align-items:center;gap:8px;color:var(--g2);font-weight:900;font-size:.95rem}
-details.sv .more::after{content:"+";display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--g2);color:#fff;font-size:1.3rem;line-height:1}
+details.sv .more{align-self:flex-end;display:inline-flex;align-items:center;gap:8px;color:var(--g2);font-weight:400;font-size:.85rem;letter-spacing:.02em}
+details.sv .more::after{content:"+";display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1.2px solid var(--g2);color:var(--g2);font-size:1rem;font-weight:300;line-height:1;transition:.15s}
+details.sv summary:hover .more::after{background:var(--g2);color:#fff}
 details.sv[open] .more::after{content:"–"}
 details.sv[open]{background:#fff;border-color:var(--g2)}
 details.sv .det{padding:0 26px 26px;border-top:1.5px dashed var(--line);margin:0 26px;padding:18px 0 24px}
