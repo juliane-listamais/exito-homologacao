@@ -199,7 +199,6 @@ footer.ft .wave{top:-1px;bottom:auto;transform:scaleY(-1)}
 .lg{flex:none;width:210px;background:#fff;border-radius:22px 22px 22px 40px;height:96px;display:flex;align-items:center;justify-content:center;padding:14px 22px;border:1.5px solid var(--line)}
 .lg img{max-width:100%;max-height:62px;width:auto;height:auto;object-fit:contain}
 .lg img[src*="mrv"]{max-width:114px}
-.lg img[src*="itb"]{max-height:64px;border-radius:8px}
 @media (max-width:860px){.lg{width:160px;height:80px;padding:10px 14px}.lg img{max-height:46px}.marq{margin:0 -22px}}
 @media (prefers-reduced-motion:reduce){.trk{animation:none}.marq{overflow-x:auto}}
 
